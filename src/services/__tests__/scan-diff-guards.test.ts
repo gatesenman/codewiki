@@ -30,4 +30,13 @@ describe('diff and security scan guards', () => {
     assert.ok(secrets.length >= 1, `expected hardcoded-secret for backticks, got ${JSON.stringify(report.findings)}`)
   })
 
+  it('skips Windows node_modules paths as noise', () => {
+    const report = scanSecurity([{
+      path: 'C:\\proj\\node_modules\\pkg\\index.js',
+      content: 'eval(userInput)\nconst password = "s3cret-value"\n',
+    }])
+    assert.equal(report.filesScanned, 0)
+    assert.equal(report.findings.length, 0)
+  })
+
 })

@@ -122,7 +122,7 @@ function maskValue(line: string): string {
 
 /** Files whose findings are noise (tests, fixtures, vendored). */
 function isNoiseFile(path: string): boolean {
-  return /(^|\/)(node_modules|dist|build|out|vendor|\.min\.)/.test(path) ||
+  return /(^|[\/\\])(node_modules|dist|build|out|vendor|\.min\.)/.test(path) ||
     /\.(test|spec)\.[tj]sx?$/.test(path)
 }
 
