@@ -39,4 +39,17 @@ describe('diff and security scan guards', () => {
     assert.equal(report.findings.length, 0)
   })
 
+  it('does not flag loopback IPv6 or case-variant localhost http URLs', () => {
+    const report = scanSecurity([{
+      path: 'src/dev.ts',
+      content: [
+        'const a = "http://[::1]:8080/health"',
+        'const b = "HTTP://LOCALHOST:3000/"',
+        'const c = "http://example.com/api"',
+      ].join('\n') + '\n',
+    }])
+    const http = report.findings.filter((f) => f.rule === 'http-url')
+    assert.equal(http.length, 1, `expected only example.com, got ${JSON.stringify(http)}`)
+    assert.ok(http[0].snippet.includes('example.com'))
+  })
 })

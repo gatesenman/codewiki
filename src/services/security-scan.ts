@@ -108,7 +108,7 @@ const RULES: Rule[] = [
     id: 'http-url',
     severity: 'low',
     message: 'Cleartext http:// URL (prefer https)',
-    test: /["'`]http:\/\/(?!localhost|127\.0\.0\.1|0\.0\.0\.0)/,
+    test: /["'`]http:\/\/(?!localhost|127\.0\.0\.1|0\.0\.0\.0|\[::1\])/i,
   },
 ]
 
