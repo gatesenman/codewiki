@@ -24,8 +24,8 @@ export function generateUnifiedDiff(
   filePath: string,
   contextLines: number = 3,
 ): DiffLine[] {
-  const oldLines = original.split('\n')
-  const newLines = modified.split('\n')
+  const oldLines = original.replace(/\r\n/g, '\n').replace(/\r/g, '\n').split('\n')
+  const newLines = modified.replace(/\r\n/g, '\n').replace(/\r/g, '\n').split('\n')
   const result: DiffLine[] = []
 
   result.push({ type: 'header', content: `--- a/${filePath}` })

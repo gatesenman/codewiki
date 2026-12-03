@@ -44,7 +44,7 @@ const RULES: Rule[] = [
     id: 'hardcoded-secret',
     severity: 'high',
     message: 'Possible hardcoded secret / credential assigned in source',
-    test: /(?:secret|token|password|passwd|api[_-]?key|access[_-]?key|client[_-]?secret|auth[_-]?token)\s*[:=]\s*["'][^"']{6,}["']/i,
+    test: /["']?(?:secret|token|password|passwd|api[_-]?key|access[_-]?key|client[_-]?secret|auth[_-]?token)["']?\s*[:=]\s*["'`][^"'`]{6,}["'`]/i,
     maskSnippet: true,
   },
   {
@@ -108,7 +108,7 @@ const RULES: Rule[] = [
     id: 'http-url',
     severity: 'low',
     message: 'Cleartext http:// URL (prefer https)',
-    test: /["'`]http:\/\/(?!localhost|127\.0\.0\.1|0\.0\.0\.0)/,
+    test: /["'`]http:\/\/(?!localhost|127\.0\.0\.1|0\.0\.0\.0|\[::1\])/i,
   },
 ]
 
@@ -122,7 +122,7 @@ function maskValue(line: string): string {
 
 /** Files whose findings are noise (tests, fixtures, vendored). */
 function isNoiseFile(path: string): boolean {
-  return /(^|\/)(node_modules|dist|build|out|vendor|\.min\.)/.test(path) ||
+  return /(^|[\/\\])(node_modules|dist|build|out|vendor|\.min\.)/.test(path) ||
     /\.(test|spec)\.[tj]sx?$/.test(path)
 }
 
