@@ -21,4 +21,13 @@ describe('diff and security scan guards', () => {
     assert.ok(secrets.length >= 1, `expected hardcoded-secret, got ${JSON.stringify(report.findings)}`)
   })
 
+  it('detects backtick-quoted token assignments', () => {
+    const report = scanSecurity([{
+      path: 'src/auth.ts',
+      content: 'const auth_token = `abcd123456`\n',
+    }])
+    const secrets = report.findings.filter((f) => f.rule === 'hardcoded-secret')
+    assert.ok(secrets.length >= 1, `expected hardcoded-secret for backticks, got ${JSON.stringify(report.findings)}`)
+  })
+
 })
