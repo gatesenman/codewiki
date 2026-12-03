@@ -1,0 +1,15 @@
+import { describe, it } from 'node:test'
+import assert from 'node:assert/strict'
+import { generateUnifiedDiff } from '../diff-utils.ts'
+import { scanSecurity } from '../security-scan.ts'
+
+describe('diff and security scan guards', () => {
+  it('treats CRLF and LF only line-ending differences as identical', () => {
+    const original = 'alpha\r\nbeta\r\ngamma\r\n'
+    const modified = 'alpha\nbeta\ngamma\n'
+    const diff = generateUnifiedDiff(original, modified, 'src/app.ts')
+    const changes = diff.filter((l) => l.type === 'add' || l.type === 'remove')
+    assert.equal(changes.length, 0, `expected no add/remove, got ${JSON.stringify(diff)}`)
+  })
+
+})
