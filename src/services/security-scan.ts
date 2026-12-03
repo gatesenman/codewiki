@@ -44,7 +44,7 @@ const RULES: Rule[] = [
     id: 'hardcoded-secret',
     severity: 'high',
     message: 'Possible hardcoded secret / credential assigned in source',
-    test: /(?:secret|token|password|passwd|api[_-]?key|access[_-]?key|client[_-]?secret|auth[_-]?token)\s*[:=]\s*["'][^"']{6,}["']/i,
+    test: /["']?(?:secret|token|password|passwd|api[_-]?key|access[_-]?key|client[_-]?secret|auth[_-]?token)["']?\s*[:=]\s*["'][^"']{6,}["']/i,
     maskSnippet: true,
   },
   {

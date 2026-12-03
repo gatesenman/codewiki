@@ -12,4 +12,13 @@ describe('diff and security scan guards', () => {
     assert.equal(changes.length, 0, `expected no add/remove, got ${JSON.stringify(diff)}`)
   })
 
+  it('detects JSON-quoted password and api_key assignments', () => {
+    const report = scanSecurity([{
+      path: 'src/config.ts',
+      content: 'const cfg = {"password": "s3cret-value", "api_key": "live-abcdef"}\n',
+    }])
+    const secrets = report.findings.filter((f) => f.rule === 'hardcoded-secret')
+    assert.ok(secrets.length >= 1, `expected hardcoded-secret, got ${JSON.stringify(report.findings)}`)
+  })
+
 })
