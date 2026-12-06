@@ -52,7 +52,6 @@ Acerca do AI Code Knowledge Base — wiki baseada em ontologia, grafo de conheci
 
 É necessário Node.js 18+ e git. Clona, compila e empacota para a sua plataforma automaticamente. Ver [INSTALL.md](INSTALL.md) para pormenores e transferências pré-compiladas.
 
-```bash
 
 ## Configuração
 

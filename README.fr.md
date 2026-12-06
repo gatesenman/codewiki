@@ -52,7 +52,6 @@
 
 Il faut Node.js 18+ et git. Clone, construit et empaquete pour votre plateforme automatiquement. Voir [INSTALL.md](INSTALL.md) pour les détails et les téléchargements préconstruits.
 
-```bash
 
 ## Configuration
 
