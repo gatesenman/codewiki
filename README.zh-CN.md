@@ -53,7 +53,6 @@ About AI Code Knowledge Base — ontology-based wiki, knowledge graph, semantic 
 需要 Node.js 18+ 与 git。脚本会自动 clone、构建并打包成你当前平台的安装包。
 详见 [INSTALL.md](INSTALL.md)（含预编译安装包下载）。
 
-```bash
 
 ## 配置
 
