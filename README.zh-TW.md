@@ -24,13 +24,13 @@ About AI Code Knowledge Base — ontology-based wiki, knowledge graph, semantic 
 
 *生成的架構圖*
 
-![語義搜索](docs/images/search.png)
+![語義搜尋](docs/images/search.png)
 
-*語義搜索*
+*語義搜尋*
 
-![設置](docs/images/settings.png)
+![設定](docs/images/settings.png)
 
-*設置*
+*設定*
 
 ## 執行環境
 
@@ -56,7 +56,7 @@ About AI Code Knowledge Base — ontology-based wiki, knowledge graph, semantic 
 
 ## 設定
 
-1. 打開應用 → 點擊 **設置**（齒輪圖標）
+1. 打開應用 → 點擊 **設定**（齒輪圖標）
 2. 選擇 LLM Provider（OpenAI、Anthropic、DeepSeek、Ollama）
 3. 填入 API Key（使用 Ollama 時無需填寫）
 4. 選擇模型
