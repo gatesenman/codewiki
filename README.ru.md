@@ -52,7 +52,6 @@
 
 Нужны Node.js 18+ и git. Клонирование, сборка и упаковка под вашу платформу выполняются автоматически. Подробности и готовые загрузки — в [INSTALL.md](INSTALL.md).
 
-
 ## Конфигурация
 
 1. Откройте приложение → нажмите **Настройки** (значок шестерёнки)
@@ -99,8 +98,3 @@
 ```bash
 curl -s https://api.github.com/repos/gatesenman/codewiki/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-
