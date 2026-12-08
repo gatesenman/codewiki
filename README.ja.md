@@ -52,7 +52,6 @@ AI コード知識ベースについて — オントロジーに基づく Wiki�
 
 Node.js 18 以降と git が必要です。クローン、構築、お使いのプラットフォーム向けのパッケージを自動で行います。詳細と既製ダウンロードは [INSTALL.md](INSTALL.md) を参照。
 
-
 ## 設定
 
 1. アプリを開き、**設定**（歯車）をクリック
@@ -99,8 +98,3 @@ Issue とプルリクエストを歓迎します。詳細は [CONTRIBUTING.md](C
 ```bash
 curl -s https://api.github.com/repos/gatesenman/codewiki/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-
