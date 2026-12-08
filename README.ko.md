@@ -52,7 +52,6 @@ AI 코드 지식 베이스 소개 — 온톨로지 기반 위키, 지식 그래�
 
 Node.js 18+와 git이 필요합니다. 클론, 빌드, 사용 중인 플랫폼용 패키징을 자동으로 합니다. 자세한 내용과 미리 빌드된 내려받기는 [INSTALL.md](INSTALL.md)를 보세요.
 
-
 ## 구성
 
 1. 앱을 열고 **설정**(톱니바퀴)을 클릭
@@ -99,8 +98,3 @@ Node.js 18+와 git이 필요합니다. 클론, 빌드, 사용 중인 플랫폼�
 ```bash
 curl -s https://api.github.com/repos/gatesenman/codewiki/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-
