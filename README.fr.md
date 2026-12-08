@@ -52,7 +52,6 @@
 
 Il faut Node.js 18+ et git. Clone, construit et empaquete pour votre plateforme automatiquement. Voir [INSTALL.md](INSTALL.md) pour les détails et les téléchargements préconstruits.
 
-
 ## Configuration
 
 1. Ouvrez l'application → cliquez **Paramètres** (icône d'engrenage)
@@ -99,8 +98,3 @@ Ce projet est placé sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour l
 ```bash
 curl -s https://api.github.com/repos/gatesenman/codewiki/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-

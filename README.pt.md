@@ -52,7 +52,6 @@ Acerca do AI Code Knowledge Base — wiki baseada em ontologia, grafo de conheci
 
 É necessário Node.js 18+ e git. Clona, compila e empacota para a sua plataforma automaticamente. Ver [INSTALL.md](INSTALL.md) para pormenores e transferências pré-compiladas.
 
-
 ## Configuração
 
 1. Abra a aplicação → clique em **Definições** (ícone de engrenagem)
@@ -99,8 +98,3 @@ Este projeto é licenciado sob a licença MIT. Consulte o ficheiro [LICENSE](LIC
 ```bash
 curl -s https://api.github.com/repos/gatesenman/codewiki/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-

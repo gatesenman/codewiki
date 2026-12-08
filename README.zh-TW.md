@@ -53,7 +53,6 @@ About AI Code Knowledge Base — ontology-based wiki, knowledge graph, semantic 
 需要 Node.js 18+ 與 git。腳本會自動 clone、構建並打包成你當前平臺的安裝包。
 詳見 [INSTALL.md](INSTALL.md)（含預編譯安裝包下載）。
 
-
 ## 設定
 
 1. 打開應用 → 點擊 **設定**（齒輪圖標）
@@ -104,8 +103,3 @@ About AI Code Knowledge Base — ontology-based wiki, knowledge graph, semantic 
 ```bash
 curl -s https://api.github.com/repos/gatesenman/codewiki/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-
