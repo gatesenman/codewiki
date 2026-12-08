@@ -52,7 +52,6 @@ About AI Code Knowledge Base — ontology-based wiki, knowledge graph, semantic 
 
 Requires Node.js 18+ and git. Clones, builds, and packages for your platform automatically. See [INSTALL.md](INSTALL.md) for details and prebuilt downloads.
 
-
 ## Configuration
 
 1. Open the app → click **Settings** (gear icon)
@@ -103,8 +102,3 @@ This project is licensed under the MIT license. See the [LICENSE](LICENSE) file 
 ```bash
 curl -s https://api.github.com/repos/gatesenman/codewiki/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-
