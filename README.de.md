@@ -52,7 +52,6 @@
 
 Es werden Node.js 18+ und git benötigt. Klonen, Bauen und Paketieren für Ihre Plattform erfolgen automatisch. Siehe [INSTALL.md](INSTALL.md) für Einzelheiten und vorbereitete Downloads.
 
-
 ## Konfiguration
 
 1. Öffnen Sie die App → klicken Sie auf **Einstellungen** (Zahnrad)
@@ -99,8 +98,3 @@ Dieses Projekt steht unter der MIT-Lizenz. Details stehen in der Datei [LICENSE]
 ```bash
 curl -s https://api.github.com/repos/gatesenman/codewiki/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-
